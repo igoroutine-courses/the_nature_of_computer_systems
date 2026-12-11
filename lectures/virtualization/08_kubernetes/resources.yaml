@@ -1,0 +1,8 @@
+# Фрагмент spec.containers[] из спецификации Pod
+resources:
+  requests:
+    cpu: 500m
+    memory: 128Mi
+  limits:
+    cpu: "2"
+    memory: 256Mi

@@ -1,0 +1,12 @@
+[Unit]
+Description=Orders lecture demo
+
+[Service]
+Environment=ORDERS_ADDR=127.0.0.1:8080
+DynamicUser=yes
+ExecStart=/usr/local/bin/orders-demo
+EnvironmentFile=-/run/orders-demo.env
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
